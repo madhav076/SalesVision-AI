@@ -1,0 +1,21 @@
+[
+    "Unit_Price",
+    "Discount_Pct",
+    "Is_Promotion",
+    "Is_Holiday",
+    "Year",
+    "Month",
+    "Day_Of_Week",
+    "Is_Weekend",
+    "Store_Location_Rural",
+    "Store_Location_Suburban",
+    "Store_Location_Urban",
+    "Product_Category_Beauty & Care",
+    "Product_Category_Clothing",
+    "Product_Category_Electronics",
+    "Product_Category_Groceries",
+    "Product_Category_Home & Kitchen",
+    "Customer_Segment_Casual",
+    "Customer_Segment_Regular",
+    "Customer_Segment_VIP"
+]

@@ -1,0 +1,21 @@
+{
+    "experiment_id": "exp_linear_regression_20260722_131435",
+    "timestamp": "2026-07-22T13:14:35.345043",
+    "model_name": "Linear Regression",
+    "hyperparameters": {
+        "fit_intercept": true
+    },
+    "metrics": {
+        "r2": 0.1614,
+        "adjusted_r2": 0.1574,
+        "mae": 20.8415,
+        "mse": 2641.7071,
+        "rmse": 51.3975,
+        "mape": 0.4881,
+        "median_absolute_error": 12.9603,
+        "explained_variance": 0.1616
+    },
+    "training_time_seconds": 3.3957,
+    "cross_validation_score": 0.14586562638537565,
+    "random_seed": 42
+}

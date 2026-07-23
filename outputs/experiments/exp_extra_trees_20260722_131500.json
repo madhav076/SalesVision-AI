@@ -1,0 +1,22 @@
+{
+    "experiment_id": "exp_extra_trees_20260722_131500",
+    "timestamp": "2026-07-22T13:15:00.815086",
+    "model_name": "Extra Trees",
+    "hyperparameters": {
+        "max_depth": 10,
+        "n_estimators": 100
+    },
+    "metrics": {
+        "r2": 0.1223,
+        "adjusted_r2": 0.1181,
+        "mae": 21.4554,
+        "mse": 2764.8574,
+        "rmse": 52.5819,
+        "mape": 0.5004,
+        "median_absolute_error": 12.4134,
+        "explained_variance": 0.1231
+    },
+    "training_time_seconds": 6.0073,
+    "cross_validation_score": 0.0909343617880577,
+    "random_seed": 42
+}

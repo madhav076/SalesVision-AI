@@ -1,0 +1,21 @@
+{
+    "experiment_id": "exp_ridge_regression_20260722_131437",
+    "timestamp": "2026-07-22T13:14:37.383145",
+    "model_name": "Ridge Regression",
+    "hyperparameters": {
+        "alpha": 100.0
+    },
+    "metrics": {
+        "r2": 0.1614,
+        "adjusted_r2": 0.1574,
+        "mae": 20.8295,
+        "mse": 2641.7001,
+        "rmse": 51.3975,
+        "mape": 0.4882,
+        "median_absolute_error": 12.9586,
+        "explained_variance": 0.1616
+    },
+    "training_time_seconds": 2.0315,
+    "cross_validation_score": 0.14588287371998435,
+    "random_seed": 42
+}

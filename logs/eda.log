@@ -1,0 +1,7 @@
+[2026-07-22 13:09:20] [EDALogger] [INFO]: ==========================================
+[2026-07-22 13:09:20] [EDALogger] [INFO]:    EXECUTION STAGE 3: AUTOMATED EDA ENGINE
+[2026-07-22 13:09:20] [EDALogger] [INFO]: ==========================================
+[2026-07-22 13:09:20] [EDALogger] [INFO]: Generating high-resolution EDA visualization figures...
+[2026-07-22 13:14:31] [EDALogger] [INFO]: Successfully exported 14 figures to 'outputs/figures'.
+[2026-07-22 13:14:31] [EDALogger] [INFO]: Computing statistical metrics and exporting summary reports...
+[2026-07-22 13:14:31] [EDALogger] [INFO]: EDA statistical tables and Markdown report successfully exported to 'outputs/reports'.

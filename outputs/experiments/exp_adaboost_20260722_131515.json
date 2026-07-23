@@ -1,0 +1,22 @@
+{
+    "experiment_id": "exp_adaboost_20260722_131515",
+    "timestamp": "2026-07-22T13:15:15.472032",
+    "model_name": "AdaBoost",
+    "hyperparameters": {
+        "n_estimators": 30,
+        "learning_rate": 0.05
+    },
+    "metrics": {
+        "r2": 0.0802,
+        "adjusted_r2": 0.0758,
+        "mae": 25.8748,
+        "mse": 2897.6207,
+        "rmse": 53.8296,
+        "mape": 0.685,
+        "median_absolute_error": 17.6818,
+        "explained_variance": 0.0998
+    },
+    "training_time_seconds": 8.2929,
+    "cross_validation_score": 0.0817902354168872,
+    "random_seed": 42
+}

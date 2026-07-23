@@ -1,0 +1,22 @@
+{
+    "experiment_id": "exp_decision_tree_20260722_131444",
+    "timestamp": "2026-07-22T13:14:44.395261",
+    "model_name": "Decision Tree",
+    "hyperparameters": {
+        "min_samples_split": 10,
+        "max_depth": 5
+    },
+    "metrics": {
+        "r2": 0.1107,
+        "adjusted_r2": 0.1065,
+        "mae": 22.4833,
+        "mse": 2801.2871,
+        "rmse": 52.9272,
+        "mape": 0.5413,
+        "median_absolute_error": 14.0658,
+        "explained_variance": 0.1112
+    },
+    "training_time_seconds": 0.9099,
+    "cross_validation_score": 0.09846095399214945,
+    "random_seed": 42
+}

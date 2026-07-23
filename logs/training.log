@@ -1,0 +1,44 @@
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: ==========================================
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]:    EXECUTION STAGE 4: MODEL TRAINING & TUNING
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: ==========================================
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: XGBoost is not installed. Skipping XGBoost.
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: LightGBM is not installed. Skipping LightGBM.
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: CatBoost is not installed. Skipping CatBoost.
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: Loaded 9 regression algorithms for training.
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: --- Training & Tuning: Linear Regression ---
+[2026-07-22 13:14:31] [TrainingLogger] [INFO]: Executing GridSearchCV for LinearRegression (2 combinations)...
+[2026-07-22 13:14:35] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.1459
+[2026-07-22 13:14:35] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_linear_regression_20260722_131435.json
+[2026-07-22 13:14:35] [TrainingLogger] [INFO]: --- Training & Tuning: Ridge Regression ---
+[2026-07-22 13:14:35] [TrainingLogger] [INFO]: Executing GridSearchCV for Ridge (5 combinations)...
+[2026-07-22 13:14:37] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.1459
+[2026-07-22 13:14:37] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_ridge_regression_20260722_131437.json
+[2026-07-22 13:14:37] [TrainingLogger] [INFO]: --- Training & Tuning: Lasso Regression ---
+[2026-07-22 13:14:37] [TrainingLogger] [INFO]: Executing GridSearchCV for Lasso (4 combinations)...
+[2026-07-22 13:14:40] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.1459
+[2026-07-22 13:14:40] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_lasso_regression_20260722_131440.json
+[2026-07-22 13:14:40] [TrainingLogger] [INFO]: --- Training & Tuning: ElasticNet ---
+[2026-07-22 13:14:40] [TrainingLogger] [INFO]: Executing RandomizedSearchCV for ElasticNet (9 combinations, 10 samples)...
+[2026-07-22 13:14:43] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.1459
+[2026-07-22 13:14:43] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_elasticnet_20260722_131443.json
+[2026-07-22 13:14:43] [TrainingLogger] [INFO]: --- Training & Tuning: Decision Tree ---
+[2026-07-22 13:14:43] [TrainingLogger] [INFO]: Executing RandomizedSearchCV for DecisionTreeRegressor (12 combinations, 10 samples)...
+[2026-07-22 13:14:44] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.0985
+[2026-07-22 13:14:44] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_decision_tree_20260722_131444.json
+[2026-07-22 13:14:44] [TrainingLogger] [INFO]: --- Training & Tuning: Random Forest ---
+[2026-07-22 13:14:44] [TrainingLogger] [INFO]: Executing RandomizedSearchCV for RandomForestRegressor (12 combinations, 10 samples)...
+[2026-07-22 13:14:54] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.0967
+[2026-07-22 13:14:54] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_random_forest_20260722_131454.json
+[2026-07-22 13:14:54] [TrainingLogger] [INFO]: --- Training & Tuning: Extra Trees ---
+[2026-07-22 13:14:54] [TrainingLogger] [INFO]: Executing GridSearchCV for ExtraTreesRegressor (6 combinations)...
+[2026-07-22 13:15:00] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.0909
+[2026-07-22 13:15:00] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_extra_trees_20260722_131500.json
+[2026-07-22 13:15:00] [TrainingLogger] [INFO]: --- Training & Tuning: Gradient Boosting ---
+[2026-07-22 13:15:00] [TrainingLogger] [INFO]: Executing GridSearchCV for GradientBoostingRegressor (8 combinations)...
+[2026-07-22 13:15:07] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.1558
+[2026-07-22 13:15:07] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_gradient_boosting_20260722_131507.json
+[2026-07-22 13:15:07] [TrainingLogger] [INFO]: --- Training & Tuning: AdaBoost ---
+[2026-07-22 13:15:07] [TrainingLogger] [INFO]: Executing RandomizedSearchCV for AdaBoostRegressor (9 combinations, 10 samples)...
+[2026-07-22 13:15:15] [TrainingLogger] [INFO]: Tuning complete. Best CV Score (r2): 0.0818
+[2026-07-22 13:15:15] [TrainingLogger] [INFO]: Experiment logged to: outputs/experiments\exp_adaboost_20260722_131515.json
+[2026-07-22 13:15:18] [TrainingLogger] [INFO]: Saved training report document to: outputs/reports\training_report.md

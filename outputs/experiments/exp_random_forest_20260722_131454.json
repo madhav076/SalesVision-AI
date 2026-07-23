@@ -1,0 +1,23 @@
+{
+    "experiment_id": "exp_random_forest_20260722_131454",
+    "timestamp": "2026-07-22T13:14:54.761519",
+    "model_name": "Random Forest",
+    "hyperparameters": {
+        "n_estimators": 50,
+        "min_samples_split": 5,
+        "max_depth": 10
+    },
+    "metrics": {
+        "r2": 0.1125,
+        "adjusted_r2": 0.1082,
+        "mae": 22.0217,
+        "mse": 2795.858,
+        "rmse": 52.8759,
+        "mape": 0.5124,
+        "median_absolute_error": 12.203,
+        "explained_variance": 0.1142
+    },
+    "training_time_seconds": 10.3291,
+    "cross_validation_score": 0.09667757255307381,
+    "random_seed": 42
+}

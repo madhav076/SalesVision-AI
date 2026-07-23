@@ -1,0 +1,22 @@
+{
+    "experiment_id": "exp_elasticnet_20260722_131443",
+    "timestamp": "2026-07-22T13:14:43.480150",
+    "model_name": "ElasticNet",
+    "hyperparameters": {
+        "l1_ratio": 0.2,
+        "alpha": 0.01
+    },
+    "metrics": {
+        "r2": 0.1614,
+        "adjusted_r2": 0.1574,
+        "mae": 20.8258,
+        "mse": 2641.7147,
+        "rmse": 51.3976,
+        "mape": 0.4882,
+        "median_absolute_error": 12.9565,
+        "explained_variance": 0.1616
+    },
+    "training_time_seconds": 2.5364,
+    "cross_validation_score": 0.14588259567233378,
+    "random_seed": 42
+}

@@ -1,0 +1,6 @@
+Transaction_ID,Date,Store_ID,Store_Location,Product_ID,Product_Category,Customer_Segment,Unit_Price,Discount_Pct,Is_Promotion,Is_Holiday,Predicted_Sales
+TXN_100000,2023-01-01,STR_108,Urban,PRD_1047,Groceries,Regular,36.41,0.02,0,0,77.93
+TXN_100001,2023-01-01,STR_112,Urban,PRD_1399,Clothing,Casual,56.73,0.04,0,0,65.41
+TXN_100002,2023-01-01,STR_114,Suburban,PRD_1282,Electronics,Regular,330.37,0.05,0,0,53.97
+TXN_100003,2023-01-01,STR_104,Suburban,PRD_1261,Beauty & Care,VIP,13.19,0.01,0,0,92.7
+TXN_100004,2023-01-01,STR_107,Rural,PRD_1102,Electronics,Regular,1090.19,0.02,0,0,42.28

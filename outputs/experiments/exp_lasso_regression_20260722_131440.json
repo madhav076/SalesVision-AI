@@ -1,0 +1,21 @@
+{
+    "experiment_id": "exp_lasso_regression_20260722_131440",
+    "timestamp": "2026-07-22T13:14:40.927482",
+    "model_name": "Lasso Regression",
+    "hyperparameters": {
+        "alpha": 0.01
+    },
+    "metrics": {
+        "r2": 0.1614,
+        "adjusted_r2": 0.1574,
+        "mae": 20.8382,
+        "mse": 2641.7436,
+        "rmse": 51.3979,
+        "mape": 0.4881,
+        "median_absolute_error": 12.9495,
+        "explained_variance": 0.1616
+    },
+    "training_time_seconds": 3.5388,
+    "cross_validation_score": 0.1458695466269375,
+    "random_seed": 42
+}

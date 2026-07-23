@@ -1,0 +1,107 @@
+# Sales Prediction System Configuration
+
+project_name: "Sales Prediction using Machine Learning"
+version: "2.0.0"
+random_seed: 42
+
+paths:
+  raw_data: "data/raw/sales_data.csv"
+  interim_data: "data/interim/sales_interim.csv"
+  processed_data_dir: "data/processed"
+  sample_data: "data/sample/sample_sales.csv"
+  saved_models_dir: "saved_models"
+  outputs_dir: "outputs"
+  figures_dir: "outputs/figures"
+  reports_dir: "outputs/reports"
+  predictions_dir: "outputs/predictions"
+  experiments_dir: "outputs/experiments"
+  logs_dir: "logs"
+
+logging:
+  pipeline_log: "logs/pipeline.log"
+  validation_log: "logs/validation.log"
+  eda_log: "logs/eda.log"
+  training_log: "logs/training.log"
+  model_selection_log: "logs/model_selection.log"
+  evaluation_log: "logs/evaluation.log"
+  log_level: "INFO"
+
+dataset_generator:
+  num_samples: 20000
+  missing_ratio: 0.03
+  duplicate_ratio: 0.01
+  outlier_ratio: 0.015
+
+validation:
+  max_missing_pct: 0.30
+  allow_future_dates: false
+  allow_negative_sales: false
+  allow_negative_price: false
+  price_min: 0.01
+  discount_min: 0.0
+  discount_max: 1.0
+
+split_params:
+  test_size: 0.2
+  shuffle: true
+  random_state: 42
+
+preprocessing:
+  scaling_method: "standard" # options: standard, minmax
+  numerical_imputation: "median" # options: median, mean
+  categorical_imputation: "mode" # options: mode, constant
+  outlier_strategy: "iqr_capping" # options: iqr_capping, iqr_removal, none
+  iqr_multiplier: 1.5
+
+eda:
+  figure_dpi: 300
+  color_palette: "viridis"
+  save_csv: true
+  save_json: true
+  save_markdown: true
+
+training:
+  cv_folds: 5
+  n_iter_random_search: 10
+  primary_metric: "cv_score" # options: cv_score, rmse, r2
+  secondary_metric: "rmse"
+  fast_mode: false # Set true for faster testing with smaller parameter grids
+
+models:
+  linear_regression:
+    fit_intercept: true
+  ridge:
+    alpha: [0.1, 1.0, 10.0]
+  lasso:
+    alpha: [0.01, 0.1, 1.0]
+  elastic_net:
+    alpha: [0.01, 0.1, 1.0]
+    l1_ratio: [0.2, 0.5, 0.7]
+  decision_tree:
+    max_depth: [5, 10, 15, null]
+    min_samples_split: [2, 5, 10]
+  random_forest:
+    n_estimators: [50, 100]
+    max_depth: [10, 15, null]
+  extra_trees:
+    n_estimators: [50, 100]
+    max_depth: [10, 15, null]
+  gradient_boosting:
+    n_estimators: [50, 100]
+    learning_rate: [0.05, 0.1]
+    max_depth: [3, 5]
+  adaboost:
+    n_estimators: [30, 50]
+    learning_rate: [0.05, 0.1]
+  xgboost:
+    n_estimators: [50, 100]
+    learning_rate: [0.05, 0.1]
+    max_depth: [3, 5]
+  lightgbm:
+    n_estimators: [50, 100]
+    learning_rate: [0.05, 0.1]
+    num_leaves: [15, 31]
+  catboost:
+    iterations: [50, 100]
+    learning_rate: [0.05, 0.1]
+    depth: [4, 6]

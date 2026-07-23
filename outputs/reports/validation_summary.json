@@ -1,0 +1,66 @@
+{
+    "total_rows": 20200,
+    "total_columns": 12,
+    "checks_passed": true,
+    "issues": [],
+    "warnings": [
+        "Found 200 duplicate 'Transaction_ID' entries."
+    ],
+    "metrics": {
+        "duplicate_transaction_ids": 200,
+        "negative_sales_count": 0,
+        "invalid_price_count": 0,
+        "invalid_discount_count": 0,
+        "future_date_count": 0
+    },
+    "missing_summary": {
+        "Transaction_ID": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Date": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Store_ID": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Store_Location": {
+            "missing_count": 587,
+            "missing_pct": 0.0291
+        },
+        "Product_ID": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Product_Category": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Customer_Segment": {
+            "missing_count": 565,
+            "missing_pct": 0.028
+        },
+        "Unit_Price": {
+            "missing_count": 599,
+            "missing_pct": 0.0297
+        },
+        "Discount_Pct": {
+            "missing_count": 587,
+            "missing_pct": 0.0291
+        },
+        "Is_Promotion": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Is_Holiday": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        },
+        "Sales_Volume": {
+            "missing_count": 0,
+            "missing_pct": 0.0
+        }
+    }
+}

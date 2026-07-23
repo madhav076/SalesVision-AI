@@ -1,0 +1,8 @@
+{
+    "total_rows": 20000,
+    "total_columns": 12,
+    "memory_usage_mb": 2.7424402236938477,
+    "numerical_column_count": 5,
+    "categorical_column_count": 6,
+    "duplicate_rows": 0
+}

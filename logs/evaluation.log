@@ -1,0 +1,7 @@
+[2026-07-22 13:15:15] [EvaluationLogger] [INFO]: Model comparison CSV saved to: outputs/reports\model_comparison.csv
+[2026-07-22 13:15:15] [EvaluationLogger] [INFO]: Model comparison Markdown saved to: outputs/reports\model_comparison.md
+[2026-07-22 13:15:17] [EvaluationLogger] [INFO]: Diagnostic evaluation figures successfully generated in 'outputs/figures'.
+[2026-07-22 13:15:17] [EvaluationLogger] [INFO]: Saved feature importance plot to outputs/figures\18_feature_importance.png
+[2026-07-22 13:15:17] [EvaluationLogger] [INFO]: Generating Partial Dependence Plots...
+[2026-07-22 13:15:17] [EvaluationLogger] [INFO]: Saved PDP plot to outputs/figures\22_partial_dependence.png
+[2026-07-22 13:15:17] [EvaluationLogger] [INFO]: SHAP library is not installed. Skipping SHAP visual analysis.

@@ -1,0 +1,16 @@
+{
+    "dataset_shape": [
+        20000,
+        12
+    ],
+    "target_variable": "Sales_Volume",
+    "target_mean": 58.63278725550563,
+    "target_std": 58.287955054288,
+    "top_correlated_features": {
+        "Sales_Volume": 1.0,
+        "Is_Promotion": 0.24495051657967182,
+        "Discount_Pct": 0.2415677352593856,
+        "Is_Holiday": 0.08120448440541417,
+        "Unit_Price": -0.14126303437868845
+    }
+}
